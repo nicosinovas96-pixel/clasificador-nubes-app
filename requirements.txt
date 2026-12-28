@@ -1,0 +1,5 @@
+streamlit
+fastai
+timm
+huggingface_hub
+pillow
